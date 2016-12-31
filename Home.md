@@ -9,3 +9,13 @@ momapp has the options of adding and removing menu items available for his/her k
 
 ### kidapp
 kidapp has the option of viewing the menu items and ordering a particular item which will be notified to momapp through push notifications.
+
+# aws 
+following aws features were used
+### api gateway
+### lambda
+### dynamodb
+### cloudformation
+### codepipeline
+### SNS
+### ClouldWatch
