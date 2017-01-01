@@ -3,7 +3,7 @@ momkid is a project for trying to learn aws features. Sample application is a in
 
 momkid is application which help connecting mom and his/her kid. At present the only option is communicting regarding their afterschool food options.
 
-# iosapps
+# ios apps
 ### momapp
 momapp has the options of adding and removing menu items available for his/her kid. Also orders send by the kid can be  viewed. Adding and removing menu items from this app will be notified to kidapp through ios push notifications.
 
@@ -12,10 +12,10 @@ kidapp has the option of viewing the menu items and ordering a particular item w
 
 # aws 
 following aws features were used
-### api gateway
-### lambda
-### dynamodb
-### cloudformation
-### codepipeline
-### SNS
-### ClouldWatch
+### [api gateway](https://aws.amazon.com/api-gateway/)
+### [lambda](https://aws.amazon.com/lambda/)
+### [dynamodb](https://aws.amazon.com/dynamodb/)
+### [cloudformation](https://aws.amazon.com/cloudformation/)
+### [codepipeline](https://aws.amazon.com/codepipeline/)
+### [simple notification service](https://aws.amazon.com/sns/)
+### [clouldwatch](https://aws.amazon.com/sns/)
