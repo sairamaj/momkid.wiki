@@ -7,7 +7,7 @@ momkid is application which help connecting mom and his/her kid. At present the 
 * As a new to aws enviornment experiment with aws and get a sample application from end to end ( from source code check-in to application deployment)
 * Use less code and more aws features
 
-## Technology
+# Technology
 * swift 3.0 for ios development
 * javascript (node.js) for server delopement
 
