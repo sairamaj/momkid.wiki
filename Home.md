@@ -1,8 +1,18 @@
 # Overview
-momkid is a project for trying to learn aws features. Sample application is a interaction between 2 ios apps through aws infrastructure.
+momkid is a project for trying to learn aws features(as new aws developer). Sample application is a interaction between 2 ios apps through aws infrastructure.
 
 momkid is application which help connecting mom and his/her kid. At present the only option is communicting regarding their afterschool food options.
 
+# Goals
+* As a new to aws enviornment experiment with aws and get a sample application from end to end ( from source code check-in to application deployment)
+* Use less code and more aws features
+
+## Technology
+* swift 3.0 for ios development
+* javascript (node.js) for server delopement
+
+# Application
+   application screen shot/usecase info here.
 # ios apps
 ### momapp
 momapp has the options of adding and removing menu items available for his/her kid. Also orders send by the kid can be  viewed. Adding and removing menu items from this app will be notified to kidapp through ios push notifications.
