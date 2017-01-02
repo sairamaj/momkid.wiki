@@ -4,7 +4,7 @@ momkid is a project for trying to learn aws features(as new aws developer). Samp
 momkid is application which help connecting mom and his/her kid. At present the only option is communicting regarding their afterschool food options.
 
 # Goals
-* As a new to aws enviornment experiment with aws and get a sample application from end to end ( from source code check-in to application deployment)
+* As a new to aws enviornment, experiment with aws and get a sample application from end to end ( from source code check-in to application deployment)
 * Use less code and more aws features
 
 # Technology
@@ -29,3 +29,12 @@ following aws features were used
 ### [codepipeline](https://aws.amazon.com/codepipeline/)
 ### [simple notification service](https://aws.amazon.com/sns/)
 ### [clouldwatch](https://aws.amazon.com/sns/)
+
+# source code
+         /
+         /src
+         /src/ios
+         /src/ios/momapp
+         /src/ios/kidapp
+         /test
+
