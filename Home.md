@@ -67,3 +67,15 @@ following aws features were used
          /test                   integration test (javascript mocha test cases)
          /test/manual            manual testing of Rest Api
 
+# Some things I learned along the way
+* start everything with aws console and then use aws cli tool to automate 
+* test individual items (like lambda, gateway, dynamo db) in console as they have test feature 
+* aws documentation is prety good
+* aws free account is not really free as with experimentation you may cross free limits (enable alerts on billing to be notify)
+
+# Resource
+* [Continuous Deployment for Serverless Applications] (https://aws.amazon.com/it/blogs/compute/category/amazon-api-gateway/?nc1=h_ls)
+* [Introducing Simplified Serverless Application Deployment and Management] (https://aws.amazon.com/blogs/compute/introducing-simplified-serverless-application-deplyoment-and-management/)
+
+while learning found very useful blogs
+
