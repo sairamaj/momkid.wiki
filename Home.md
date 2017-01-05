@@ -39,9 +39,9 @@ following aws features were used
  [clould 9](https://c9.io) 
  [Visual code editor](https://code.visualstudio.com/)
  ## Tools
-*  node.js
+*  [node.js] (https://nodejs.org/en/)
 *  [mocha for javascript testing] (https://www.npmjs.com/package/mocha)
-*  [should](https://www.npmjs.com/package/should)
+*  [should for test assertions](https://www.npmjs.com/package/should)
 
 # source code
          /
