@@ -35,10 +35,11 @@ following aws features were used
  Used both windows and [clould 9](https://c9.io/) for server side development (Node.js)
 
 # Software
- XCode for ios with Swift 3.0
- [clould 9](https://c9.io) 
- [Visual code editor](https://code.visualstudio.com/)
- ## Tools
+* XCode for ios with Swift 3.0
+* [clould 9](https://c9.io) 
+* [Visual code editor](https://code.visualstudio.com/)
+
+# Tools
 *  [node.js] (https://nodejs.org/en/)
 *  [mocha for javascript testing] (https://www.npmjs.com/package/mocha)
 *  [should for test assertions](https://www.npmjs.com/package/should)
