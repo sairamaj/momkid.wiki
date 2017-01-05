@@ -58,12 +58,12 @@ following aws features were used
 
 # source code
          /
-         /src
-         /src/server
-         /src/client
-         /src/client/ios
-         /src/client/ios/momapp
-         /src/client/ios/kidapp
-         /test
-         /test/manual
+         /src                    source root
+         /src/server             server side code  (Javascript)
+         /src/client             client side code root
+         /src/client/ios         ios app code root
+         /src/client/ios/momapp  momapp source code (swift)
+         /src/client/ios/kidapp  kidapp source code (swift)
+         /test                   integration test (javascript mocha test cases)
+         /test/manual            manual testing of Rest Api
 
