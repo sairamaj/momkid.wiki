@@ -12,7 +12,7 @@ momkid is application which help connecting mom and his/her kid. At present the 
 # Goals
 * As a new to aws enviornment, experiment with aws and get a sample application from end to end ( from source code check-in to application deployment)
 * Use less code and more aws features
-* No authentication and not much error handle ( aws default handler is pretty good with [CloudWatch] (https://aws.amazon.com/cloudwatch/)
+* No authentication and not much error handle ( aws default handler is pretty good with and can log good information [CloudWatch] (https://aws.amazon.com/cloudwatch/) logs
 
 # Technology
 * swift 3.0 for ios development
@@ -73,7 +73,7 @@ following aws features were used
 * aws documentation is prety good
 * aws free account is not really free as with experimentation you may cross free limits (enable alerts on billing to be notify)
 
-# Resource
+# Resources
 while learning found very useful blogs
 * [Continuous Deployment for Serverless Applications] (https://aws.amazon.com/it/blogs/compute/category/amazon-api-gateway/?nc1=h_ls)
 * [Introducing Simplified Serverless Application Deployment and Management] (https://aws.amazon.com/blogs/compute/introducing-simplified-serverless-application-deplyoment-and-management/)
