@@ -74,8 +74,9 @@ following aws features were used
 * aws free account is not really free as with experimentation you may cross free limits (enable alerts on billing to be notify)
 
 # Resource
+while learning found very useful blogs
 * [Continuous Deployment for Serverless Applications] (https://aws.amazon.com/it/blogs/compute/category/amazon-api-gateway/?nc1=h_ls)
 * [Introducing Simplified Serverless Application Deployment and Management] (https://aws.amazon.com/blogs/compute/introducing-simplified-serverless-application-deplyoment-and-management/)
 
-while learning found very useful blogs
+
 
