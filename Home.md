@@ -59,8 +59,11 @@ following aws features were used
 # source code
          /
          /src
-         /src/ios
-         /src/ios/momapp
-         /src/ios/kidapp
+         /src/server
+         /src/client
+         /src/client/ios
+         /src/client/ios/momapp
+         /src/client/ios/kidapp
          /test
+         /test/manual
 
