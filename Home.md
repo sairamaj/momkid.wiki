@@ -30,6 +30,19 @@ following aws features were used
 ### [simple notification service](https://aws.amazon.com/sns/)
 ### [clouldwatch](https://aws.amazon.com/sns/)
 
+# Hardware
+ Used Mac for IOS development ( don't have choice here)
+ Used both windows and [clould 9](https://c9.io/) for server side development (Node.js)
+
+# Software
+ XCode for ios with Swift 3.0
+ [clould 9](https://c9.io) 
+ [Visual code editor](https://code.visualstudio.com/)
+ ## Tools
+*  node.js
+*  [mocha for javascript testing] (https://www.npmjs.com/package/mocha)
+*  [should](https://www.npmjs.com/package/should)
+
 # source code
          /
          /src
