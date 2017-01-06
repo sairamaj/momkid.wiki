@@ -66,6 +66,19 @@ following aws features were used
          /src/client/ios/kidapp  kidapp source code (swift)
          /test                   integration test (javascript mocha test cases)
          /test/manual            manual testing of Rest Api
+# Development
+## Server
+### Dynamo Db
+### Lambda
+### Api Gateway
+### SNS
+### CloudFormation
+### Codepipeline
+
+## Client
+### ios push notifications
+### momapp
+### kidapp
 
 # Some things I learned along the way
 * start everything with aws console and then use aws cli tool to automate 
