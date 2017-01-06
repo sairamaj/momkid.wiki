@@ -20,7 +20,8 @@ momkid is application which help connecting mom and his/her kid. At present the 
 
 # Application
 ## architecture
-![architecture diagram](https://onedrive.live.com/?cid=D42955E3BCDC8407&id=D42955E3BCDC8407%213813&parId=D42955E3BCDC8407%21113&o=OneUp)
+[[https://github.com/sairamaj/momkid/blob/master/archtecturediagram.png|alt=architecture]]
+ 
 
 # ios apps
 ### momapp
