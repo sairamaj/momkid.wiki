@@ -266,6 +266,21 @@ once you applied this template everything is ready to go and one can test Rest A
 
 ### Codepipeline
 
+ [codepipeline](http://docs.aws.amazon.com/codepipeline/latest/userguide/codepipeline-user.pdf) is a continuous integration and continuous delivery service 
+
+with momapp RestApi we have devidied in below steps
+* source code step( github is the source)
+* code build which runs clould formation package command to package the source in to s3 bucket
+* deploy in to **cert** ( use clouldformation deploy in to **momapp_cert**) where api gateway, lamdba and dynamodb tables are suffixed with cert
+* run integration test (run mocha on test directory to with cert urls to see cert deployment worked)
+* manual approval ( at this stage a notification will be sent (SNS configured) to approver)
+* once approved deploy to prod (use cloudformation deploy in to **momapp_prod**)
+
+If any code is checked in github (https://github.com/momkid) within minutes codepipe line will be run and email is sent to approver.
+
+#####    steps:
+* building codepipe line is done manual (through console at this time ) but can be used clouldformation templates to automate these steps also.
+
 ## Client
 ### ios push notifications
 ### momapp
