@@ -225,6 +225,45 @@ From lambda code (addMenuItem.js,removeMenuItem.js,addOrder.js) sns notification
 * currently these steps were not automated but can done easily by using clouldformation
 
 ### CloudFormation
+   [clouldformation](http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/cfn-ug.pdf) from aws web site is: "AWS CloudFormation is a service that helps you model and set up your Amazon Web Services
+resources so that you can spend less time managing those resources and more time focusing on your
+applications that run in AWS. You create a template that describes all the AWS resources that you
+want (like Amazon EC2 instances or Amazon RDS DB instances), and AWS CloudFormation takes
+care of provisioning and configuring those resources for you. You don't need to individually create and
+configure AWS resources and figure out what's dependent on what; AWS CloudFormation handles all
+of that.
+
+so far we have done things manually in console to setup dynamodb, lambda and api Gateway to get our Rest API working.
+now we can automate these using [clouldformation](http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/cfn-ug.pdf).
+
+with clouldformation you define a template about what you want and use and using one of the tools (console,awi-cli, aws-sdk, codepipeline)
+apply this template. By applying this template all resources are created automatically and by deleting this template things wll be cleanedup completely.
+
+The template can be defined in [json](http://www.json.org/) or [yaml](http://yaml.org/) format. I choose yaml format which is much simpler.
+For serverless infrastrucutre the resource type used will be : AWS::Serverless.*
+
+<table>
+  <tr>
+     <td>lambda with api gateway</td>
+     <td>AWS::Serverless::Function</td>
+  </tr>
+  <tr>
+    <td>creating table</td>
+    <td>AWS::Serverless::SimpleTable</td>
+  </tr>
+</table>
+
+#####    steps:
+* author the app_spec.yaml with resource
+* use aws command line tool to package (later we will use codepipeline to automate this steps also).
+  * package creates the source in to  zip and uploads to s3 bucket and creates new template with newly updated source url (this is how source is uploaded)
+  * command to package is "_aws cloudformation package --template-file app_spec.yaml --output-template-file new_app_spec.yaml --s3-bucket momkid_"
+* use aws command to deploy and this creates a stack(this will be automated later using code pipeline) ( which you can monitor the progress in console )
+  * deploy is the one which creates all the resources ( api gateway, lambda, database)
+  * command to deploy using "_aws is: aws cloudformation deploy --template-file new_app_spec.yaml --stack-name momkid --capabilities CAPABILITY_IAM --parameter-overrides Stage=prod_"
+
+once you applied this template everything is ready to go and one can test Rest Api using curl at this point.  
+
 ### Codepipeline
 
 ## Client
