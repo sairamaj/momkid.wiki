@@ -150,6 +150,51 @@ these lambda functions will be attached to api gateway to be executed for REST a
 *          automate using [clouldformation](https://aws.amazon.com/cloudformation/) ( more on this below)  
 
 ### Api Gateway
+
+[api gateway](https://aws.amazon.com/api-gateway/) is where Rest Apis will be created.
+following are the RestApi used in this app.
+<table>   
+   <tr>
+      <td>/menuitem</td>
+      <td>GET</td>
+      <td></td>
+      <td>gets menu items</td>
+   </tr>
+   <tr>
+      <td>/menuitem</td>
+      <td>POST</td>
+      <td>pay load: { "name": "Pasta"}</td>
+      <td>adds menu items</td>
+   </tr>
+   <tr>
+      <td>/menuitem</td>
+      <td>DELETE</td>
+      <td>/{menuItem}</td>
+      <td>removes menu items</td>
+   </tr>
+   <tr>
+      <td>/orders</td>
+      <td>GET</td>
+      <td></td>
+      <td>gets current orders</td>
+   </tr>
+   <tr>
+      <td>/orders</td>
+      <td>POST</td>
+      <td>pay load: {"menuitem": "Pasta"}</td>
+      <td>adds a order with menu item</td>
+   </tr>
+   </tr>
+</table>
+
+while creating api Gateway choose as lambda in integration.
+#####    steps:
+*          create manually and connect lambda
+*          test through console
+*          deploy through console ( important as without this the url is not available outside)
+*          test through the desktop (using curl or any other client tool)
+*          automate these through [clouldformation](https://aws.amazon.com/cloudformation/) ( more on this below)  
+
 ### SNS
 ### CloudFormation
 ### Codepipeline
