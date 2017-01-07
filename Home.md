@@ -117,6 +117,38 @@ dynamodb can be tested [locally]
 
 
 ### Lambda
+[lambda](https://aws.amazon.com/lambda/) 
+is code which will be run somewhere(you don't care and this is what makes serverless) following functions were used in this app
+<table>
+  <tr>
+    <td>addMenuItem</td>
+    <td>adds a menu item</td>
+  </tr>
+  <tr>
+    <td>removeMenuItem</td>
+    <td>removes a menu item</td>
+  </tr>
+  <tr>
+    <td>getMenuItems</td>
+    <td>gets menuitems</td>
+  </tr>
+  <tr>
+    <td>addOrder</td>
+    <td>adds a order</td>
+  </tr>
+  <tr>
+    <td>getOrders</td>
+    <td>gets existing orders</td>
+  </tr>
+     
+</table>
+				
+these lambda functions will be attached to api gateway to be executed for REST api.
+##### steps:
+*          create manually functions in aws console
+*          test through aws console
+*          automate using [clouldformation](https://aws.amazon.com/cloudformation/) ( more on this below)  
+
 ### Api Gateway
 ### SNS
 ### CloudFormation
