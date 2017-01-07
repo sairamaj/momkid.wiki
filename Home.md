@@ -239,6 +239,7 @@ From lambda code (addMenuItem.js,removeMenuItem.js,addOrder.js) sns notification
 * aws free account is not really free as with experimentation you may cross free limits (enable alerts on billing to be notify)
 * having worked on windows where things are case insensitive but in aws world where i used ubuntu for build I have to be careful using proper case.
 * also on the same lines the backslash (\) and forward slash(/) work in windows but does not in aws world ( I have to use / for file paths)
+
 # Resources
 while learning found very useful blogs
 * [Continuous Deployment for Serverless Applications] (https://aws.amazon.com/it/blogs/compute/category/amazon-api-gateway/?nc1=h_ls)
