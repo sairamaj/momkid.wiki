@@ -69,8 +69,52 @@ following aws features were used
          /test                   integration test (javascript mocha test cases)
          /test/manual            manual testing of Rest Api
 # Development
-## Server
+## Server 
 ### Dynamo Db
+[dynamodb](https://aws.amazon.com/dynamodb/) is NoSQL database in aws. 
+<table>   
+   <tr>
+      <td>menuitem</td>
+   </tr>
+   </tr>
+      <td></td>
+      <td>name</td>
+      <td>menu item name</td>
+      <td>key</td>
+   </tr>
+   <tr>
+      <td>order</td>
+   </tr>
+   <tr>
+      <td></td>
+      <td>confirmationId</td>
+      <td>order confirmation id</td>
+      <td>key</td>
+   </tr>
+
+   <tr>
+      <td></td>
+      <td>menuitem</td>
+      <td>menu item ordered</td>
+      <td></td>
+   </tr>
+
+   <tr>
+      <td></td>
+      <td>date</td>
+      <td>date and time ordered</td>
+      <td></td>
+   </tr>
+
+</table>
+dynamodb can be tested [locally]
+  (https://aws.amazon.com/about-aws/whats-new/2013/09/12/amazon-dynamodb-local/) (without aws account) and when everything is ready one can point the url to aws cloud.
+#####    steps:
+*       develop locally using local test tool provided by aws   
+*       if good then point url to cloud and now things should work in clould
+*       automate these steps using [clouldformation](https://aws.amazon.com/cloudformation/) ( more on this below)  
+
+
 ### Lambda
 ### Api Gateway
 ### SNS
