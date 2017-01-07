@@ -283,6 +283,48 @@ If any code is checked in github (https://github.com/momkid) within minutes code
 
 ## Client
 ### ios push notifications
+iOS 9, push notifications can:
+* Display a short text message
+* Play a notification sound
+* Set a badge number on the app’s icon
+* Provide actions the user can take without opening the app
+* Be silent, allowing the app to wake up in the background and perform a task
+
+In order to do push notifications there are plenty of steps which are described [here](https://www.appcoda.com/push-notification-ios/).
+aws makes all these steps very easy as simple as sending email (through aws sns) after initial setup with ios certificates.
+
+#####    steps:
+* download APN push certificate from apple developer site
+* _openssl_ tool will allow to extract public and private key from the certificates which you need to setup in aws console
+* in aws ssn console, create application which will ask for these private and public certificate
+* add a end point( setting up ios device ) with device id where you want to send the notifications.[how to get device id of a device](https://community.pushwoosh.com/questions/243/how-can-i-find-what-is-my-device-token) 
+* send a test message in console and you should see a notification in your ios app. 
+* create a topic with the above application (you can send message directly to application but creating a topic and adding multiple subscriptions like email, sms, push notifications is good idea.)
+* send a test message to this topic through console
+* now you can use aws-sdk from your lambda java script code to send a message to this topic.
+```javascript
+ var payload = {
+    default: data,
+    APNS: {
+      aps: {
+        alert: data,
+        sound: 'default',
+        badge: 1
+      }
+    }
+  }
+
+  // first have to stringify the inner APNS object...
+  payload.APNS = JSON.stringify(payload.APNS)
+  // then have to stringify the entire message payload
+  payload = JSON.stringify(payload)
+
+  sns.publish({
+    Message: payload,
+    MessageStructure: 'json',
+    TopicArn: topicArn
+  }, callback)
+```
 ### momapp
 ### kidapp
 
@@ -298,6 +340,6 @@ If any code is checked in github (https://github.com/momkid) within minutes code
 while learning found very useful blogs
 * [Continuous Deployment for Serverless Applications] (https://aws.amazon.com/it/blogs/compute/category/amazon-api-gateway/?nc1=h_ls)
 * [Introducing Simplified Serverless Application Deployment and Management] (https://aws.amazon.com/blogs/compute/introducing-simplified-serverless-application-deplyoment-and-management/)
-
+* [Beginer's guid to push notifications in Swift](https://www.appcoda.com/push-notification-ios/)
 
 
