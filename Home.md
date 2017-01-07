@@ -72,6 +72,7 @@ following aws features were used
 ## Server 
 ### Dynamo Db
 [dynamodb](https://aws.amazon.com/dynamodb/) is NoSQL database in aws. 
+following tables were used in this app.
 <table>   
    <tr>
       <td>menuitem</td>
