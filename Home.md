@@ -196,6 +196,34 @@ while creating api Gateway choose as lambda in integration.
 *          automate these through [clouldformation](https://aws.amazon.com/cloudformation/) ( more on this below)  
 
 ### SNS
+
+[simple notification service](https://aws.amazon.com/sns/faqs/) is notification service capable of pusing notifications(email, push notificaitons, sms)
+
+2 topics( a topic is collection of endpoints(push notifications)) were created one for _momkid_ ios app push notification and another for _momkid_ push notification )
+
+From lambda code (addMenuItem.js,removeMenuItem.js,addOrder.js) sns notifications sent using aws-sdk api.
+<table>
+    <tr>
+        <td>addMenuItem</td>
+        <td>notification to kidapp</td>
+    </tr>
+    <tr>
+        <td>removeMenuItem</td>
+        <td>notification to kidapp</td>
+    </tr>
+    <tr>
+        <td>addOrder</td>
+        <td>notification to momapp</td>
+    </tr>
+</table>
+
+#####    steps:
+* get device ids for both ios devices (2 devices used one for momapp and another one for kidapp). Device id for ios devices can be obtained by following [here](https://community.pushwoosh.com/questions/243/how-can-i-find-what-is-my-device-token)
+* through console add application 
+* through console add topic
+* test from console
+* currently these steps were not automated but can done easily by using clouldformation
+
 ### CloudFormation
 ### Codepipeline
 
