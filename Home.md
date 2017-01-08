@@ -45,7 +45,7 @@ following aws features were used
  Used both windows and [clould 9](https://c9.io/) for server side development (Node.js)
 
 # Software
-* XCode for ios with Swift 3.0
+* XCode(8.2.1) for ios with Swift 3.0
 * [clould 9](https://c9.io) 
 * [Visual code editor](https://code.visualstudio.com/)
 
