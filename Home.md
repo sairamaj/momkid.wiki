@@ -150,6 +150,8 @@ these lambda functions will be attached to api gateway to be executed for REST a
 *          test through aws console
 *          automate using [clouldformation](https://aws.amazon.com/cloudformation/) ( more on this below)  
 
+####&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Screen Shots](https://github.com/sairamaj/momkid/wiki/Lambda-Screen-shots)
+
 ### Api Gateway
 
 [api gateway](https://aws.amazon.com/api-gateway/) is where Rest Apis will be created.
