@@ -297,6 +297,12 @@ If any code is checked in github (https://github.com/momkid) within minutes code
 
 ####&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Screen Shots](https://github.com/sairamaj/momkid/wiki/Codepipeline-Screen-shots)
 
+#Cloudwatch
+>Amazon CloudWatch is a monitoring service for AWS cloud resources and the applications you run on AWS. You can use Amazon CloudWatch to collect and track metrics, collect and monitor log files, set alarms, and automatically react to changes in your AWS resources
+
+If anything goes wrong this where you want to start looking for errors.
+
+ 
 ## Client
 ### ios push notifications
 iOS 9, push notifications can:
