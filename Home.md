@@ -40,6 +40,9 @@ following aws features were used
 ### [simple notification service](https://aws.amazon.com/sns/)
 ### [clouldwatch](https://aws.amazon.com/sns/)
 
+all aws features can be accessed through the following interfaces
+[[https://github.com/sairamaj/momkid/blob/master/doc/awsaccess.png]]
+
 # Hardware
  Used Mac for IOS development ( don't have choice here)
  Used both windows and [clould 9](https://c9.io/) for server side development (Node.js)
