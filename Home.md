@@ -108,11 +108,10 @@ following tables were used in this app.
    </tr>
 
 </table>
-dynamodb can be tested [locally]
-  (https://aws.amazon.com/about-aws/whats-new/2013/09/12/amazon-dynamodb-local/) (without aws account) and when everything is ready one can point the url to aws cloud.
+dynamodb can be tested locally (without aws account ) and instructions [sample instructions here](https://github.com/sairamaj/momkid/wiki/Local-DynamoDb)
 #####    steps:
 *       develop locally using local test tool provided by aws   
-*       if good then point url to cloud and now things should work in clould
+*       if good then remove local url and now things should work in clould
 *       automate these steps using [clouldformation](https://aws.amazon.com/cloudformation/) ( more on this below)  
 
 ####&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Screen Shots](https://github.com/sairamaj/momkid/wiki/Dynamo-db-Screen-shots)
