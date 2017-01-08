@@ -195,7 +195,7 @@ while creating api Gateway choose as lambda in integration.
 *          test through the desktop (using curl or any other client tool)
 *          automate these through [clouldformation](https://aws.amazon.com/cloudformation/) ( more on this below)  
 
-####&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Api Screen Shots](https://github.com/sairamaj/momkid/wiki/Api-Gateway)
+####&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Api Screen Shots](https://github.com/sairamaj/momkid/wiki/Api-Gateway-Screen-shots)
 ### SNS
 
 [simple notification service](https://aws.amazon.com/sns/faqs/) is notification service capable of pusing notifications(email, push notificaitons, sms)
