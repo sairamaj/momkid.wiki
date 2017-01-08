@@ -231,6 +231,9 @@ From lambda code (addMenuItem.js,removeMenuItem.js,addOrder.js) sns notification
 * test from console
 * currently these steps were not automated but can done easily by using clouldformation
 
+####&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Screen Shots](https://github.com/sairamaj/momkid/wiki/SNS-Screen-shots)
+
+
 ### CloudFormation
    [clouldformation](http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/cfn-ug.pdf) from aws web site is:  
 > AWS CloudFormation is a service that helps you model and set up your Amazon Web Services
