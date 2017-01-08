@@ -58,7 +58,7 @@ all aws features can be accessed through the following interfaces
 *  [should for test assertions](https://www.npmjs.com/package/should)
 *  aws-sdk
 *  [standard for javascript standards] (https://www.npmjs.com/package/standard)
-*  aws cli
+*  [aws cli](https://aws.amazon.com/cli/)
 *  aws console
 
 # source code
@@ -161,19 +161,19 @@ these lambda functions will be attached to api gateway to be executed for REST a
 following are the RestApi used in this app.
 <table>   
    <tr>
-      <td>/menuitem</td>
+      <td>/menuitems</td>
       <td>GET</td>
       <td></td>
       <td>gets menu items</td>
    </tr>
    <tr>
-      <td>/menuitem</td>
+      <td>/menuitems</td>
       <td>POST</td>
       <td>pay load: { "name": "Pasta"}</td>
       <td>adds menu items</td>
    </tr>
    <tr>
-      <td>/menuitem</td>
+      <td>/menuitems</td>
       <td>DELETE</td>
       <td>/{menuItem}</td>
       <td>removes menu items</td>
