@@ -269,6 +269,9 @@ For serverless infrastrucutre the resource type used will be : AWS::Serverless.*
 
 once you applied this template everything is ready to go and one can test Rest Api using curl at this point.  
 
+
+####&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Screen Shots](https://github.com/sairamaj/momkid/wiki/Clouldformation-Screen-shots)
+
 ### Codepipeline
 
  [codepipeline](http://docs.aws.amazon.com/codepipeline/latest/userguide/codepipeline-user.pdf) is a continuous integration and continuous delivery service 
