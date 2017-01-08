@@ -17,7 +17,7 @@ Dynamo db can be run completely locally and below are the steps (source code is 
 var AWS = require('aws-sdk')
 AWS.config.update({
     region: 'us-west-2',
-    endpoint: "http://localhost:8000"
+    endpoint: "http://localhost:8000"  // running against local database
 })
 
 var docClient = new AWS.DynamoDB.DocumentClient()
