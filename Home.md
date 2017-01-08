@@ -286,6 +286,8 @@ If any code is checked in github (https://github.com/momkid) within minutes code
 #####    steps:
 * building codepipe line is done manual (through console at this time ) but can be used clouldformation templates to automate these steps also.
 
+####&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Screen Shots](https://github.com/sairamaj/momkid/wiki/Codepipeline-Screen-shots)
+
 ## Client
 ### ios push notifications
 iOS 9, push notifications can:
