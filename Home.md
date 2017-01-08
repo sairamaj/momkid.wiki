@@ -66,6 +66,7 @@ following aws features were used
          /src/client/ios         ios app code root
          /src/client/ios/momapp  momapp source code (swift)
          /src/client/ios/kidapp  kidapp source code (swift)
+         /src/localdynamodb      files to run local dynamodb
          /test                   integration test (javascript mocha test cases)
          /test/manual            manual testing of Rest Api
 # Development
