@@ -12,6 +12,9 @@ for push notifications to work
 # Create Subscription ( attaching endpoint to topic )
 [[https://github.com/sairamaj/momkid/blob/master/doc/snstopicsubscription.png]]
 ---
+# Testing
+[[https://github.com/sairamaj/momkid/blob/master/doc/momapp_testing.png]]
+---
 # MomKid Applications
 [[https://github.com/sairamaj/momkid/blob/master/doc/momapp_applications.png]]
 ---
@@ -24,5 +27,3 @@ for push notifications to work
 # MomKid subscriptions
 [[https://github.com/sairamaj/momkid/blob/master/doc/momapp_subscriptions.png]]
 ---
-# Testing
-[[https://github.com/sairamaj/momkid/blob/master/doc/momapp_testing.png]]
