@@ -21,7 +21,7 @@ momkid is application which help connecting mom and his/her kid. At present the 
 # Application
 ## architecture
 [[https://github.com/sairamaj/momkid/blob/master/archtecturediagram.png|alt=architecture]]
-https://github.com/sairamaj/momkid/wiki/Application-Screen-shots
+
 
 ####&nbsp;[Application Screen Shots](https://github.com/sairamaj/momkid/wiki/Application-Screen-shots)
 
