@@ -1,4 +1,4 @@
-Dynamo db can be run completely locally and below are the steps (source code is [here](https://github.com/sairamaj/momkid/tree/master/src/localdynamodb) 
+Dynamo db can be run completely locally and below are the steps (source code is [here](https://github.com/sairamaj/momkid/tree/master/src/localdynamodb))
 
 ## Steps
 * [download](http://dynamodb-local.s3-website-us-west-2.amazonaws.com/dynamodb_local_latest) the local dynamo db tool and unzip it
