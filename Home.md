@@ -114,11 +114,13 @@ following tables were used in this app.
    </tr>
 
 </table>
-dynamodb can be tested locally (without aws account ) and instructions [sample instructions here](https://github.com/sairamaj/momkid/wiki/Local-DynamoDb)
-#####    steps:
-*       develop locally using local test tool provided by aws   
-*       if good then remove local url and now things should work in clould
-*       automate these steps using [clouldformation](https://aws.amazon.com/cloudformation/) ( more on this below)  
+dynamodb can be tested locally (without aws account ) and instructions 
+ [sample instructions here](https://github.com/sairamaj/momkid/wiki/Local-DynamoDb)
+
+##### steps:
+* develop locally using local test tool provided by aws   
+* if good then remove local url and now things should work in clould
+* automate these steps using [clouldformation](https://aws.amazon.com/cloudformation/) ( more on this below)  
 
 #### [Screen Shots](https://github.com/sairamaj/momkid/wiki/Dynamo-db-Screen-shots)
 
