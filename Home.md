@@ -115,7 +115,8 @@ following tables were used in this app.
 
 </table>
 dynamodb can be tested locally (without aws account ) and instructions 
- [sample instructions here](https://github.com/sairamaj/momkid/wiki/Local-DynamoDb)
+
+[sample instructions here](https://github.com/sairamaj/momkid/wiki/Local-DynamoDb)
 
 ##### steps:
 * develop locally using local test tool provided by aws   
@@ -198,7 +199,7 @@ following are the RestApi used in this app.
 </table>
 
 while creating api Gateway choose as lambda in integration.
-#####steps:
+##### steps:
 * create manually and connect lambda
 * test through console
 * deploy through console ( important as without this the url is not available outside)
