@@ -23,7 +23,7 @@ momkid is application which help connecting mom and his/her kid. At present the 
 [[https://github.com/sairamaj/momkid/blob/master/archtecturediagram.png|alt=architecture]]
 
 
-####&nbsp;[Application Screen Shots](https://github.com/sairamaj/momkid/wiki/Application-Screen-shots)
+####[Application Screen Shots](https://github.com/sairamaj/momkid/wiki/Application-Screen-shots)
 
 # ios apps
 ### momapp
@@ -55,11 +55,11 @@ all aws features can be accessed through the following interfaces
 * [Visual code editor](https://code.visualstudio.com/)
 
 # Tools
-*  [node.js] (https://nodejs.org/en/)
-*  [mocha for javascript testing] (https://www.npmjs.com/package/mocha)
+*  [node.js](https://nodejs.org/en/)
+*  [mocha for javascript testing](https://www.npmjs.com/package/mocha)
 *  [should for test assertions](https://www.npmjs.com/package/should)
 *  aws-sdk
-*  [standard for javascript standards] (https://www.npmjs.com/package/standard)
+*  [standard for javascript standards](https://www.npmjs.com/package/standard)
 *  [aws cli](https://aws.amazon.com/cli/)
 *  aws console
 
@@ -120,7 +120,7 @@ dynamodb can be tested locally (without aws account ) and instructions [sample i
 *       if good then remove local url and now things should work in clould
 *       automate these steps using [clouldformation](https://aws.amazon.com/cloudformation/) ( more on this below)  
 
-####&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Screen Shots](https://github.com/sairamaj/momkid/wiki/Dynamo-db-Screen-shots)
+####[Screen Shots](https://github.com/sairamaj/momkid/wiki/Dynamo-db-Screen-shots)
 
 ### Lambda
 [lambda](https://aws.amazon.com/lambda/) 
@@ -196,14 +196,14 @@ following are the RestApi used in this app.
 </table>
 
 while creating api Gateway choose as lambda in integration.
-#####    steps:
-*          create manually and connect lambda
-*          test through console
-*          deploy through console ( important as without this the url is not available outside)
-*          test through the desktop (using curl or any other client tool)
-*          automate these through [clouldformation](https://aws.amazon.com/cloudformation/) ( more on this below)  
+#####steps:
+* create manually and connect lambda
+* test through console
+* deploy through console ( important as without this the url is not available outside)
+* test through the desktop (using curl or any other client tool)
+* automate these through [clouldformation](https://aws.amazon.com/cloudformation/) ( more on this below)  
 
-####&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Screen Shots](https://github.com/sairamaj/momkid/wiki/Api-Gateway-Screen-shots)
+####[Screen Shots](https://github.com/sairamaj/momkid/wiki/Api-Gateway-Screen-shots)
 ### SNS
 
 [simple notification service](https://aws.amazon.com/sns/faqs/) is notification service capable of pusing notifications(email, push notificaitons, sms)
@@ -226,17 +226,17 @@ From lambda code (addMenuItem.js,removeMenuItem.js,addOrder.js) sns notification
     </tr>
 </table>
 
-#####    steps:
+#####steps:
 * get device ids for both ios devices (2 devices used one for momapp and another one for kidapp). Device id for ios devices can be obtained by following [here](https://community.pushwoosh.com/questions/243/how-can-i-find-what-is-my-device-token)
 * through console add application 
 * through console add topic
 * test from console
 * currently these steps were not automated but can done easily by using clouldformation
 
-####&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Screen Shots](https://github.com/sairamaj/momkid/wiki/SNS-Screen-shots)
+####[Screen Shots](https://github.com/sairamaj/momkid/wiki/SNS-Screen-shots)
 
 
-### CloudFormation
+###CloudFormation
    [clouldformation](http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/cfn-ug.pdf) from aws web site is:  
 > AWS CloudFormation is a service that helps you model and set up your Amazon Web Services
 resources so that you can spend less time managing those resources and more time focusing on your
@@ -266,7 +266,7 @@ For serverless infrastrucutre the resource type used will be : AWS::Serverless.*
   </tr>
 </table>
 
-#####    steps:
+##### steps:
 * author the app_spec.yaml with resource
 * use aws command line tool to package (later we will use codepipeline to automate this steps also).
   * package creates the source in to  zip and uploads to s3 bucket and creates new template with newly updated source url (this is how source is uploaded)
@@ -278,7 +278,7 @@ For serverless infrastrucutre the resource type used will be : AWS::Serverless.*
 once you applied this template everything is ready to go and one can test Rest Api using curl at this point.  
 
 
-####&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Screen Shots](https://github.com/sairamaj/momkid/wiki/Clouldformation-Screen-shots)
+#### [Screen Shots](https://github.com/sairamaj/momkid/wiki/Clouldformation-Screen-shots)
 
 ### Codepipeline
 
@@ -294,17 +294,17 @@ with momapp RestApi we have devidied in below steps
 
 If any code is checked in github (https://github.com/momkid) within minutes codepipe line will be run and email is sent to approver.
 
-#####    steps:
+##### steps:
 * building codepipe line is done manual (through console at this time ) but can be used clouldformation templates to automate these steps also.
 
-####&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Screen Shots](https://github.com/sairamaj/momkid/wiki/Codepipeline-Screen-shots)
+####[Screen Shots](https://github.com/sairamaj/momkid/wiki/Codepipeline-Screen-shots)
 
-#Cloudwatch
+# Cloudwatch
 >Amazon CloudWatch is a monitoring service for AWS cloud resources and the applications you run on AWS. You can use Amazon CloudWatch to collect and track metrics, collect and monitor log files, set alarms, and automatically react to changes in your AWS resources
 
 If anything goes wrong this where you want to start looking for errors.
 
-####&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Screen Shots](https://github.com/sairamaj/momkid/wiki/Cloudwatch-Screen-shots)
+####[Screen Shots](https://github.com/sairamaj/momkid/wiki/Cloudwatch-Screen-shots)
 
 ## Client
 ### ios push notifications
@@ -375,8 +375,8 @@ it uses the api gateway API to communicate to aws
 
 # Resources
 while learning found very useful blogs
-* [Continuous Deployment for Serverless Applications] (https://aws.amazon.com/it/blogs/compute/category/amazon-api-gateway/?nc1=h_ls)
-* [Introducing Simplified Serverless Application Deployment and Management] (https://aws.amazon.com/blogs/compute/introducing-simplified-serverless-application-deplyoment-and-management/)
+* [Continuous Deployment for Serverless Applications](https://aws.amazon.com/it/blogs/compute/category/amazon-api-gateway/?nc1=h_ls)
+* [Introducing Simplified Serverless Application Deployment and Management]https://aws.amazon.com/blogs/compute/introducing-simplified-serverless-application-deplyoment-and-management/)
 * [Beginer's guid to push notifications in Swift](https://www.appcoda.com/push-notification-ios/)
 
 
